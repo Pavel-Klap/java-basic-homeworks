@@ -6,8 +6,8 @@ public class Application {
         int[][] array = {{1, 6, -1, 5}, {4, 8, 12, 120, -50}};
 
 
-        sumOfPositiveElements();
-        squareFigure(size);
+        sumOfPositiveElements(array);
+        squareFigure(6);
         diagonalSquare(size);
 
         int maxValue = findMax(array);
@@ -18,8 +18,7 @@ public class Application {
     }
 
 
-    public static void sumOfPositiveElements() {
-        int[][] array = {{1, 2, 3}, {2, 5, 8}};
+    public static void sumOfPositiveElements(int [][] array) {
         int sum = 0;
         for (int i = 0; i < array.length; i++) {
             for (int j = 0; j < array[i].length; j++) {
@@ -28,14 +27,13 @@ public class Application {
                 }
             }
         }
-        System.out.println(sum);
+        System.out.println (sum);
     }
 
-    public static void squareFigure(char[][] size) {
-        for (char i = 0; i < size.length; i++) {
-            for (char j = 0; j < size[i].length; j++) {
-                size[i][j] = '*';
-                System.out.print(size[i][j]);
+    public static void squareFigure(int size) {
+        for (int i = 0; i < size; i++) {
+            for (int j = 0; j < size; j++) {
+                System.out.print("* ");
             }
             System.out.println();
         }
@@ -75,6 +73,6 @@ public class Application {
         for (int j = 0; j < abs[1].length; j++) {
             sum += abs[1][j];
         }
-        return (sum);
+        return sum;
     }
 }
